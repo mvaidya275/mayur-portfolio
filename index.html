@@ -17,6 +17,9 @@
 
     <header class="topbar">
         <a href="#home" class="logo"><span>M</span>ayur.</a>
+        <button type="button" id="theme-toggle" class="theme-toggle">
+    Light Mode
+</button>
 
         <nav class="navbar">
             <a href="#home" class="active">Home</a>
@@ -228,41 +231,93 @@
             </div>
         </section>
 
-        <section class="contact section" id="contact">
-            <div class="section-heading">
-                <p class="section-tag">HAVE A PROJECT OR OPPORTUNITY?</p>
-                <h2>Let's <span>Connect</span></h2>
-                <p>
-                    I'm interested in internships, collaborative projects
-                    and opportunities to grow in the software and technology industry.
-                    Feel free to reach out!
-                </p>
-            </div>
+       
+<section class="contact section" id="contact">
 
-            <div class="contact-details">
-                <div class="contact-card">
-                    <span class="contact-symbol">@</span>
-                    <h3>Email</h3>
-                    <a href="mailto:mvaidya275@gmail.com">mvaidya275@gmail.com</a>
-                </div>
+    <div class="section-heading">
+        <p class="section-tag">HAVE A PROJECT OR OPPORTUNITY?</p>
+        <h2>Let's <span>Connect</span></h2>
+        <p>
+            I'm interested in internships, collaborative projects
+            and opportunities to grow in the software and technology industry.
+            Feel free to reach out!
+        </p>
+    </div>
 
-                <div class="contact-card">
-                    <span class="contact-symbol">GH</span>
-                    <h3>GitHub</h3>
-                    <a href="https://github.com/mvaidya275/mayur-portfolio" target="_blank" rel="noopener noreferrer">View My GitHub</a>
-                </div>
+    <!-- Contact Details -->
+    <div class="contact-details">
 
-                <div class="contact-card">
-                    <span class="contact-symbol">ED</span>
-                    <h3>Education</h3>
-                    <p>Nutan College of Engineering and Research</p>
-                </div>
-            </div>
-
-            <a href="mailto:mvaidya275@gmail.com" class="btn btn-primary contact-button">
-                Send Me an Email
+        <div class="contact-card">
+            <span class="contact-symbol">@</span>
+            <h3>Email</h3>
+            <a href="mailto:mvaidya275@gmail.com">
+                mvaidya275@gmail.com
             </a>
-        </section>
+        </div>
+
+        <div class="contact-card">
+            <span class="contact-symbol">GH</span>
+            <h3>GitHub</h3>
+            <a href="https://github.com/mvaidya275/mayur-portfolio"
+               target="_blank" rel="noopener noreferrer">
+                View My GitHub
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <span class="contact-symbol">ED</span>
+            <h3>Education</h3>
+            <p>Nutan College of Engineering and Research</p>
+        </div>
+
+    </div>
+
+    <!-- Contact Form -->
+    <form id="contact-form" class="contact-form" novalidate>
+
+        <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="email">Your Email</label>
+            <input
+                type="text"
+                id="email"
+                placeholder="Enter your email"
+            >
+            <small id="email-error"></small>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Write your message"
+            ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Submit Message
+        </button>
+
+        <p id="form-success"></p>
+
+    </form>
+
+    <a href="mailto:mvaidya275@gmail.com"
+       class="btn btn-primary contact-button">
+        Send Me an Email
+    </a>
+
+</section>
+
     </main>
 
     <footer class="footer">
@@ -270,6 +325,11 @@
         <p>Designed & Built by Mayur Mukund Vaidya</p>
         <p class="copyright">© 2026 Mayur Mukund Vaidya. All rights reserved.</p>
     </footer>
+    
+<button id="back-to-top" title="Back to Top">
+    ↑
+</button>
 
+<script src="script.js"></script>
 </body>
 </html>
